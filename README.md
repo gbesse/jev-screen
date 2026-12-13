@@ -165,3 +165,12 @@ FR : Préparer une file d’arbitrage entre relecteurs sans transformer les labe
 EN: Prepare reviewer adjudication queues without turning missing labels into exclusions.
 
 ES: Preparar colas de adjudicación sin convertir etiquetas ausentes en exclusiones.
+
+
+## Mise à jour / Update / Actualización
+
+Indexe les votes en un seul passage et conserve les dossiers mentionnés sans vote.
+
+Index reviewer votes in one pass. Records mentioned without a vote remain visible.
+
+Indexar los votos en una sola pasada. Los registros mencionados sin voto siguen visibles.
